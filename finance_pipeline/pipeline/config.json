@@ -1,0 +1,20 @@
+{
+  "pipeline_settings": {
+    "high_value_threshold": 1000.00
+  },
+  "file_paths": {
+    "input_data": "data.json",
+    "text_report": "report.txt",
+    "error_logger": "error.log",
+    "runtime_logger": "timer.log"
+  },
+  "category_mapping": {
+    "Income": ["Salary", "Freelance", "Bonus", "Dividend", "Refund"],
+    "Housing & Utilities": ["Rent", "Electric", "Water", "Internet", "Bill", "Phone"],
+    "Groceries & Essentials": ["Grocery", "Supermarket", "Pharmacy"],
+    "Lifestyle & Entertainment": ["Spotify", "Netflix", "Cinema", "Gym", "Restaurant", "Dinner", "Lunch", "Eats", "Book", "Clothing"],
+    "Transportation": ["Uber", "Ride", "Taxi", "Fuel", "Station"],
+    "Investments & Tech": ["Laptop", "Course", "Investment"]
+  },
+  "default_category": "Miscellaneous"
+}

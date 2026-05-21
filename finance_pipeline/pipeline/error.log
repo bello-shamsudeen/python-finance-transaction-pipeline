@@ -1,0 +1,18 @@
+2026-05-21 01:18:27,514 - root - INFO - 
+Error on TXN002, Empty/Absent Fields: category
+
+2026-05-21 01:18:27,515 - root - INFO - 
+Error on TXN005, Empty/Absent Fields: description
+
+2026-05-21 01:18:27,515 - root - INFO - 
+Error on TXN012, Empty/Absent Fields: category
+
+2026-05-21 01:18:27,527 - root - INFO - 
+Error on TXN006, Wrong transaction format: {'id': 'TXN006', 'date': '2024-01-09', 'description': 'Freelance', 'amount': 800.0, 'type': 'PENDING', 'category': 'Income'}
+
+2026-05-21 01:18:27,527 - root - INFO - 
+Error on TXN007, Wrong transaction format: {'id': 'TXN007', 'date': '2024-01-10', 'description': 'Electric', 'amount': -45.0, 'type': 'debit', 'category': 'Utilities'}
+
+2026-05-21 01:18:27,527 - root - INFO - 
+Error on TXN010, Critical Error Information: could not convert string to float: 'Free'
+
